@@ -1,0 +1,1596 @@
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shree Nakoda Medicose | Trusted Pharmacy &amp; Medical Store in Mandsaur</title>
+  <meta name="description" content="Shree Nakoda Medicose is your trusted neighbourhood pharmacy on Geeta Bhawan Road, Near Jain Mandir, Nai Abaadi, Mandsaur. Call +91 99779 63272 or enquire on WhatsApp for medicine availability and delivery enquiries." />
+  <meta name="keywords" content="Shree Nakoda Medicose, Medical Store in Mandsaur, Pharmacy in Mandsaur, Medicine Shop Near Me, Medicine Delivery in Mandsaur, Nai Abaadi Pharmacy Mandsaur, Geeta Bhawan Road Medical Store" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#087F5B" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shree Nakoda Medicose – Your Trusted Pharmacy in Mandsaur" />
+  <meta property="og:description" content="Neighbourhood pharmacy on Geeta Bhawan Road, Near Jain Mandir, Nai Abaadi, Mandsaur. Easy medicine enquiries via Call &amp; WhatsApp." />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              primary: '#087F5B',
+              dark: '#066347',
+              secondary: '#16A36A',
+              mint: '#F0FAF5',
+              mintDeep: '#E2F5EC',
+              charcoal: '#172B26',
+              muted: '#4B635C',
+              border: '#DDECE5'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -10px rgba(8, 127, 91, 0.08)',
+            'card': '0 4px 20px -4px rgba(23, 43, 38, 0.06)',
+            'card-hover': '0 20px 35px -12px rgba(8, 127, 91, 0.14)',
+            'cta': '0 10px 25px -5px rgba(8, 127, 91, 0.35)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- LocalBusiness / Pharmacy Structured Data (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Pharmacy",
+      "name": "Shree Nakoda Medicose",
+      "description": "Trusted neighbourhood pharmacy and medical store in Nai Abaadi, Mandsaur, offering medicine enquiries, prescription-based requests, healthcare essentials, and delivery enquiries via WhatsApp.",
+      "telephone": "+91-99779-63272",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Geeta Bhawan Road, Near Jain Mandir, Nai Abaadi",
+        "addressLocality": "Mandsaur",
+        "addressRegion": "Madhya Pradesh",
+        "postalCode": "458001",
+        "addressCountry": "IN"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Mandsaur"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "2"
+      },
+      "priceRange": "₹"
+    }
+  </script>
+
+  <style>
+    :root {
+      --primary: #087F5B;
+      --secondary: #16A36A;
+      --bg: #FFFFFF;
+      --mint: #F0FAF5;
+      --charcoal: #172B26;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      color: var(--charcoal);
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Hero Architectural Pattern */
+    .hero-pattern {
+      background-color: #FFFFFF;
+      background-image:
+        radial-gradient(circle at 85% 15%, rgba(22, 163, 106, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 10% 80%, rgba(8, 127, 91, 0.06) 0%, transparent 40%),
+        linear-gradient(to right, rgba(8, 127, 91, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(8, 127, 91, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+    }
+
+    /* Glassmorphism Header */
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Gentle Floating Animation for Hero Badges */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float {
+      animation: floatSlow 4.5s ease-in-out infinite;
+    }
+    .animate-float-delayed {
+      animation: floatSlow 5.2s ease-in-out 1.2s infinite;
+    }
+
+    /* Pulse ring for WhatsApp Floating Button */
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      70% { transform: scale(1.22); opacity: 0; }
+      100% { transform: scale(1.22); opacity: 0; }
+    }
+    .wa-pulse::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #16A36A;
+      animation: pulseRing 2.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+      z-index: -1;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F0FAF5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B8DCCB;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #087F5B;
+    }
+
+    /* Mobile bottom bar spacing */
+    @media (max-width: 767px) {
+      body {
+        padding-bottom: 74px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-brand-charcoal selection:bg-brand-mintDeep selection:text-brand-primary">
+
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 glass-nav border-b border-brand-border/80 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-[72px] sm:h-20">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-brand-primary flex items-center justify-center shadow-sm group-hover:bg-brand-dark transition-colors">
+            <!-- Custom Medical Cross + Leaf Emblem -->
+            <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3z" fill="rgba(255,255,255,0.14)"/>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block font-extrabold text-base sm:text-lg tracking-tight text-brand-charcoal" data-i18n="brandName">Shree Nakoda Medicose</span>
+            <span class="block text-[11px] sm:text-xs font-medium text-brand-primary tracking-wide" data-i18n="brandSub">Nai Abaadi, Mandsaur</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-brand-muted" aria-label="Primary Navigation">
+          <a href="#services" class="hover:text-brand-primary transition-colors" data-i18n="navServices">Services</a>
+          <a href="#how-to-order" class="hover:text-brand-primary transition-colors" data-i18n="navOrder">How to Order</a>
+          <a href="#why-us" class="hover:text-brand-primary transition-colors" data-i18n="navWhyUs">Why Us</a>
+          <a href="#location" class="hover:text-brand-primary transition-colors" data-i18n="navLocation">Location</a>
+          <a href="#contact" class="hover:text-brand-primary transition-colors" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <!-- Right Controls: Language Toggle + CTAs -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <!-- Language Switcher -->
+          <div class="inline-flex items-center bg-brand-mint border border-brand-border rounded-full p-0.5 text-xs font-semibold" role="group" aria-label="Language selector">
+            <button type="button" id="lang-en" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-full transition-all bg-brand-primary text-white shadow-sm">EN</button>
+            <button type="button" id="lang-hi" onclick="setLanguage('hi')" class="px-2.5 py-1 rounded-full transition-all text-brand-muted hover:text-brand-charcoal">हिं</button>
+          </div>
+
+          <!-- Desktop Call Link -->
+          <a href="tel:+919977963272" data-phone-link class="hidden md:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-brand-border bg-white text-brand-charcoal hover:border-brand-primary hover:text-brand-primary text-sm font-semibold transition-all">
+            <svg class="w-4 h-4 text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span data-i18n="headerCall">Call Now</span>
+          </a>
+
+          <!-- Desktop WhatsApp CTA -->
+          <a href="#" data-wa-link class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-primary hover:bg-brand-dark text-white text-sm font-semibold shadow-sm hover:shadow-cta transition-all">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.88 9.88 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.45 9.88-9.91 9.88zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+            <span data-i18n="headerWa">WhatsApp</span>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" class="lg:hidden p-2 rounded-xl border border-brand-border text-brand-charcoal hover:bg-brand-mint transition-colors">
+            <svg id="menu-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+            <svg id="menu-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-brand-border px-4 pt-3 pb-5 shadow-lg">
+      <nav class="flex flex-col space-y-1 text-base font-semibold text-brand-charcoal">
+        <a href="#services" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-brand-mint hover:text-brand-primary transition-colors" data-i18n="navServices">Services</a>
+        <a href="#how-to-order" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-brand-mint hover:text-brand-primary transition-colors" data-i18n="navOrder">How to Order</a>
+        <a href="#why-us" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-brand-mint hover:text-brand-primary transition-colors" data-i18n="navWhyUs">Why Us</a>
+        <a href="#location" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-brand-mint hover:text-brand-primary transition-colors" data-i18n="navLocation">Location</a>
+        <a href="#contact" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-brand-mint hover:text-brand-primary transition-colors" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="mt-4 pt-4 border-t border-brand-border grid grid-cols-2 gap-2.5">
+        <a href="tel:+919977963272" data-phone-link class="flex items-center justify-center gap-2 py-2.5 rounded-xl border border-brand-border font-semibold text-sm text-brand-charcoal">
+          <svg class="w-4 h-4 text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span data-i18n="headerCall">Call Now</span>
+        </a>
+        <a href="#" data-wa-link class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-brand-primary text-white font-semibold text-sm">
+          <span data-i18n="headerWa">WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== SECTION 1: PREMIUM HERO ==================== -->
+  <main id="top">
+    <section class="hero-pattern relative pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Left Column: Copy & CTAs -->
+          <div class="lg:col-span-7 text-left">
+            <!-- Location Pill -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-mint border border-brand-border text-brand-primary text-xs sm:text-sm font-semibold mb-6">
+              <span class="w-2 h-2 rounded-full bg-brand-secondary animate-pulse"></span>
+              <span data-i18n="heroBadge">Geeta Bhawan Road, Near Jain Mandir, Mandsaur</span>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold text-brand-charcoal tracking-tight leading-[1.12] mb-6" data-i18n="heroTitle">
+              Your Trusted Pharmacy, Just Around the Corner.
+            </h1>
+
+            <!-- Supporting Text -->
+            <p class="text-lg sm:text-xl text-brand-muted leading-relaxed max-w-2xl mb-8" data-i18n="heroSubtitle">
+              Your neighbourhood pharmacy in Mandsaur, here to help you with medicine enquiries and convenient ordering.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 mb-9">
+              <a href="#" data-wa-link class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-brand-primary hover:bg-brand-dark text-white font-bold text-base shadow-cta hover:-translate-y-0.5 transition-all">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.88 9.88 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.45 9.88-9.91 9.88zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+                <span data-i18n="ctaWaPrimary">Order on WhatsApp</span>
+              </a>
+
+              <a href="tel:+919977963272" data-phone-link class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-white hover:bg-brand-mint text-brand-charcoal border-2 border-brand-border hover:border-brand-primary font-bold text-base transition-all">
+                <svg class="w-5 h-5 text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span data-i18n="ctaCallSecondary">Call Pharmacy</span>
+              </a>
+            </div>
+
+            <!-- Hero Trust Indicators -->
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-3 pt-5 border-t border-brand-border/80 text-sm">
+              <div class="flex items-center gap-2">
+                <div class="flex items-center text-amber-400" aria-label="5 out of 5 stars">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                </div>
+                <span class="font-bold text-brand-charcoal">5.0</span>
+                <span class="text-brand-muted" data-i18n="heroReviews">(2 Google Reviews)</span>
+              </div>
+
+              <div class="flex items-center gap-2 text-brand-muted">
+                <svg class="w-4 h-4 text-brand-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="heroLocShort">Nai Abaadi, Mandsaur – 458001</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Premium Healthcare Visual Card Composition -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative bg-gradient-to-br from-brand-mint via-white to-brand-mintDeep/70 rounded-[2rem] border border-brand-border p-6 sm:p-8 shadow-soft">
+              <!-- Top Visual Header: Pharmacy Identity -->
+              <div class="flex items-center justify-between pb-5 mb-5 border-b border-brand-border/80">
+                <div class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-2xl bg-brand-primary text-white flex items-center justify-center shadow-sm">
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3z"/></svg>
+                  </div>
+                  <div>
+                    <p class="font-bold text-brand-charcoal text-base" data-i18n="brandName">Shree Nakoda Medicose</p>
+                    <p class="text-xs text-brand-primary font-semibold" data-i18n="cardCategory">Medical Store • Mandsaur</p>
+                  </div>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white border border-brand-border text-xs font-bold text-brand-primary shadow-sm">
+                  <span class="w-2 h-2 rounded-full bg-brand-secondary"></span>
+                  <span data-i18n="cardDirect">Direct Desk</span>
+                </span>
+              </div>
+
+              <!-- Quick Interactive WhatsApp Enquiry Widget inside Hero Card -->
+              <div class="bg-white rounded-2xl border border-brand-border p-5 shadow-card mb-5">
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-2" data-i18n="quickEnqLabel">Quick Medicine Enquiry</p>
+                <p class="text-sm text-brand-muted mb-3.5" data-i18n="quickEnqHint">Type a medicine name or enquiry below to message us directly on WhatsApp:</p>
+                <div class="flex flex-col gap-2.5">
+                  <input id="hero-med-input" type="text" placeholder="e.g., Medicine name or prescription query..." data-i18n-placeholder="quickEnqPlaceholder" class="w-full px-4 py-3 rounded-xl bg-brand-mint/50 border border-brand-border text-sm text-brand-charcoal placeholder:text-brand-muted/70 focus:outline-none focus:border-brand-primary focus:bg-white transition-all" />
+                  <button type="button" onclick="sendQuickHeroWhatsApp()" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-brand-secondary hover:bg-brand-primary text-white font-bold text-sm transition-all shadow-sm">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42z"/></svg>
+                    <span data-i18n="quickEnqBtn">Check Availability on WhatsApp</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Direct Contact Mini Grid -->
+              <div class="grid grid-cols-2 gap-3">
+                <a href="tel:+919977963272" data-phone-link class="flex items-center gap-3 p-3.5 rounded-2xl bg-white border border-brand-border hover:border-brand-primary transition-all group">
+                  <div class="w-9 h-9 rounded-xl bg-brand-mint flex items-center justify-center text-brand-primary group-hover:bg-brand-primary group-hover:text-white transition-colors shrink-0">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="text-[11px] font-semibold text-brand-muted" data-i18n="heroCardCall">Phone</p>
+                    <p class="text-xs font-bold text-brand-charcoal truncate">+91 99779 63272</p>
+                  </div>
+                </a>
+
+                <a href="#location" class="flex items-center gap-3 p-3.5 rounded-2xl bg-white border border-brand-border hover:border-brand-primary transition-all group">
+                  <div class="w-9 h-9 rounded-xl bg-brand-mint flex items-center justify-center text-brand-primary group-hover:bg-brand-primary group-hover:text-white transition-colors shrink-0">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="text-[11px] font-semibold text-brand-muted" data-i18n="heroCardStore">Store Location</p>
+                    <p class="text-xs font-bold text-brand-charcoal truncate" data-i18n="heroCardLandmark">Near Jain Mandir</p>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Subtle Floating Google Rating Pill (Desktop) -->
+              <div class="hidden sm:flex items-center gap-2.5 absolute -top-4 -right-3 bg-white border border-brand-border px-4 py-2.5 rounded-2xl shadow-card animate-float">
+                <div class="w-8 h-8 rounded-full bg-amber-50 flex items-center justify-center text-amber-500 font-extrabold text-sm">5.0</div>
+                <div class="leading-tight">
+                  <p class="text-xs font-bold text-brand-charcoal" data-i18n="floatRatingTitle">Google Rated</p>
+                  <p class="text-[11px] text-brand-muted" data-i18n="floatRatingSub">5.0 ★ (2 Reviews)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: TRUST & CREDIBILITY ==================== -->
+    <section class="bg-brand-mint border-y border-brand-border py-10 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Trust Item 1 -->
+          <div class="reveal flex items-start gap-4 bg-white rounded-2xl p-5 border border-brand-border shadow-card">
+            <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-500 flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <div>
+              <h2 class="font-bold text-brand-charcoal text-base" data-i18n="trust1Title">5.0 Google Rating</h2>
+              <p class="text-sm text-brand-muted mt-0.5" data-i18n="trust1Desc">Rated 5.0 stars based on 2 Google reviews.</p>
+            </div>
+          </div>
+
+          <!-- Trust Item 2 -->
+          <div class="reveal flex items-start gap-4 bg-white rounded-2xl p-5 border border-brand-border shadow-card">
+            <div class="w-11 h-11 rounded-xl bg-brand-mint text-brand-primary flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div>
+              <h2 class="font-bold text-brand-charcoal text-base" data-i18n="trust2Title">Local Neighbourhood Store</h2>
+              <p class="text-sm text-brand-muted mt-0.5" data-i18n="trust2Desc">Dependable pharmacy serving Nai Abaadi residents.</p>
+            </div>
+          </div>
+
+          <!-- Trust Item 3 -->
+          <div class="reveal flex items-start gap-4 bg-white rounded-2xl p-5 border border-brand-border shadow-card">
+            <div class="w-11 h-11 rounded-xl bg-brand-mint text-brand-primary flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <div>
+              <h2 class="font-bold text-brand-charcoal text-base" data-i18n="trust3Title">Easy Phone &amp; WhatsApp</h2>
+              <p class="text-sm text-brand-muted mt-0.5" data-i18n="trust3Desc">Quick enquiries without complicated apps or forms.</p>
+            </div>
+          </div>
+
+          <!-- Trust Item 4 -->
+          <div class="reveal flex items-start gap-4 bg-white rounded-2xl p-5 border border-brand-border shadow-card">
+            <div class="w-11 h-11 rounded-xl bg-brand-mint text-brand-primary flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h2 class="font-bold text-brand-charcoal text-base" data-i18n="trust4Title">Convenient Mandsaur Location</h2>
+              <p class="text-sm text-brand-muted mt-0.5" data-i18n="trust4Desc">Geeta Bhawan Road, right near Jain Mandir.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: WHAT WE OFFER ==================== -->
+    <section id="services" class="py-20 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="max-w-2xl mx-auto text-center mb-14 reveal">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-brand-mint text-brand-primary text-xs font-bold uppercase tracking-wider mb-3" data-i18n="servicesTag">What We Offer</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-charcoal tracking-tight mb-4" data-i18n="servicesTitle">
+            Everyday Pharmacy Support, Made Simple
+          </h2>
+          <p class="text-brand-muted text-base sm:text-lg" data-i18n="servicesSubtitle">
+            Reach out to confirm availability, share your prescription, or enquire about healthcare essentials directly with our pharmacy.
+          </p>
+        </div>
+
+        <!-- 6 Service Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Service 1 -->
+          <article class="reveal group bg-white rounded-3xl border border-brand-border p-7 shadow-card hover:shadow-card-hover hover:border-brand-primary/40 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-13 h-13 w-12 h-12 rounded-2xl bg-brand-mint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg>
+              </div>
+              <h3 class="text-xl font-bold text-brand-charcoal mb-2.5" data-i18n="srv1Title">Medicine Enquiries</h3>
+              <p class="text-sm sm:text-[15px] text-brand-muted leading-relaxed mb-6" data-i18n="srv1Desc">
+                Check medicine availability before stepping out. Call or message us with your requirement for a prompt response.
+              </p>
+            </div>
+            <a href="#" data-wa-custom="Hello Shree Nakoda Medicose! I have a medicine enquiry and would like to check availability." class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-primary hover:text-brand-dark group-hover:gap-2.5 transition-all">
+              <span data-i18n="srv1Cta">Enquire on WhatsApp</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="reveal group bg-white rounded-3xl border border-brand-border p-7 shadow-card hover:shadow-card-hover hover:border-brand-primary/40 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-brand-mint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              </div>
+              <h3 class="text-xl font-bold text-brand-charcoal mb-2.5" data-i18n="srv2Title">Prescription-Based Requests</h3>
+              <p class="text-sm sm:text-[15px] text-brand-muted leading-relaxed mb-6" data-i18n="srv2Desc">
+                Share a clear photo of your doctor's prescription on WhatsApp so we can confirm availability and assist you smoothly.
+              </p>
+            </div>
+            <a href="#" data-wa-custom="Hello Shree Nakoda Medicose! I would like to share my prescription to check medicine availability." class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-primary hover:text-brand-dark group-hover:gap-2.5 transition-all">
+              <span data-i18n="srv2Cta">Share Prescription</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="reveal group bg-white rounded-3xl border border-brand-border p-7 shadow-card hover:shadow-card-hover hover:border-brand-primary/40 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-brand-mint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </div>
+              <h3 class="text-xl font-bold text-brand-charcoal mb-2.5" data-i18n="srv3Title">Healthcare Essentials</h3>
+              <p class="text-sm sm:text-[15px] text-brand-muted leading-relaxed mb-6" data-i18n="srv3Desc">
+                Enquire about everyday family healthcare essentials and wellness items available at our Mandsaur store.
+              </p>
+            </div>
+            <a href="#" data-wa-custom="Hello Shree Nakoda Medicose! I would like to enquire about healthcare essentials availability." class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-primary hover:text-brand-dark group-hover:gap-2.5 transition-all">
+              <span data-i18n="srv3Cta">Ask Availability</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="reveal group bg-white rounded-3xl border border-brand-border p-7 shadow-card hover:shadow-card-hover hover:border-brand-primary/40 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-brand-mint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3 class="text-xl font-bold text-brand-charcoal mb-2.5" data-i18n="srv4Title">Personal Care Products</h3>
+              <p class="text-sm sm:text-[15px] text-brand-muted leading-relaxed mb-6" data-i18n="srv4Desc">
+                Check with us for daily hygiene, skincare, and personal care items for your household needs.
+              </p>
+            </div>
+            <a href="#" data-wa-custom="Hello Shree Nakoda Medicose! I would like to enquire about personal care products." class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-primary hover:text-brand-dark group-hover:gap-2.5 transition-all">
+              <span data-i18n="srv4Cta">Enquire Now</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="reveal group bg-white rounded-3xl border border-brand-border p-7 shadow-card hover:shadow-card-hover hover:border-brand-primary/40 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-brand-mint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </div>
+              <h3 class="text-xl font-bold text-brand-charcoal mb-2.5" data-i18n="srv5Title">Medicine Availability Assistance</h3>
+              <p class="text-sm sm:text-[15px] text-brand-muted leading-relaxed mb-6" data-i18n="srv5Desc">
+                Looking for a specific medicine? Message us first so we can verify stock and save you an unnecessary trip.
+              </p>
+            </div>
+            <a href="#" data-wa-custom="Hello Shree Nakoda Medicose! Could you please help me check availability for a specific medicine?" class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-primary hover:text-brand-dark group-hover:gap-2.5 transition-all">
+              <span data-i18n="srv5Cta">Check Stock</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="reveal group bg-white rounded-3xl border border-brand-border p-7 shadow-card hover:shadow-card-hover hover:border-brand-primary/40 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-brand-mint text-brand-primary flex items-center justify-center mb-5 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              </div>
+              <h3 class="text-xl font-bold text-brand-charcoal mb-2.5" data-i18n="srv6Title">Delivery Enquiries</h3>
+              <p class="text-sm sm:text-[15px] text-brand-muted leading-relaxed mb-6" data-i18n="srv6Desc">
+                Confirm whether local delivery or quick counter pickup can be arranged for your order via WhatsApp.
+              </p>
+            </div>
+            <a href="#" data-wa-custom="Hello Shree Nakoda Medicose! I would like to enquire about medicine delivery options in Mandsaur." class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-primary hover:text-brand-dark group-hover:gap-2.5 transition-all">
+              <span data-i18n="srv6Cta">Ask About Delivery</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+        </div>
+
+        <!-- Subtle Truthful Availability Note -->
+        <p class="text-center text-xs sm:text-sm text-brand-muted mt-9 max-w-2xl mx-auto" data-i18n="servicesDisclaimer">
+          Note: All product and medicine availability is subject to confirmation by the pharmacy. Prescription medicines require a valid doctor's prescription.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: HOW TO ORDER ==================== -->
+    <section id="how-to-order" class="py-20 sm:py-24 bg-brand-mint border-y border-brand-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto text-center mb-14 reveal">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-white border border-brand-border text-brand-primary text-xs font-bold uppercase tracking-wider mb-3" data-i18n="orderTag">Simple 3-Step Process</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-charcoal tracking-tight mb-4" data-i18n="orderTitle">
+            How to Enquire &amp; Order Medicines
+          </h2>
+          <p class="text-brand-muted text-base sm:text-lg" data-i18n="orderSubtitle">
+            No downloads, no sign-ups. Just a simple call or WhatsApp message to get started.
+          </p>
+        </div>
+
+        <!-- 3 Steps Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7 relative">
+          <!-- Step 1 -->
+          <div class="reveal relative bg-white rounded-3xl p-8 border border-brand-border shadow-card">
+            <div class="flex items-center justify-between mb-6">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-brand-primary text-white font-extrabold text-lg shadow-sm">01</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-primary bg-brand-mint px-3 py-1 rounded-full" data-i18n="step1Badge">Step 1</span>
+            </div>
+            <h3 class="text-xl font-bold text-brand-charcoal mb-3" data-i18n="step1Title">Contact Us</h3>
+            <p class="text-brand-muted text-sm sm:text-[15px] leading-relaxed" data-i18n="step1Desc">
+              Call us directly on +91 99779 63272 or tap the WhatsApp button to start a conversation with Shree Nakoda Medicose.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="reveal relative bg-white rounded-3xl p-8 border border-brand-border shadow-card">
+            <div class="flex items-center justify-between mb-6">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-brand-primary text-white font-extrabold text-lg shadow-sm">02</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-primary bg-brand-mint px-3 py-1 rounded-full" data-i18n="step2Badge">Step 2</span>
+            </div>
+            <h3 class="text-xl font-bold text-brand-charcoal mb-3" data-i18n="step2Title">Share Your Requirement</h3>
+            <p class="text-brand-muted text-sm sm:text-[15px] leading-relaxed" data-i18n="step2Desc">
+              Send your medicine name or a clear photo of your prescription on WhatsApp so we can verify stock availability.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="reveal relative bg-white rounded-3xl p-8 border border-brand-border shadow-card">
+            <div class="flex items-center justify-between mb-6">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-brand-primary text-white font-extrabold text-lg shadow-sm">03</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-primary bg-brand-mint px-3 py-1 rounded-full" data-i18n="step3Badge">Step 3</span>
+            </div>
+            <h3 class="text-xl font-bold text-brand-charcoal mb-3" data-i18n="step3Title">Confirm Your Order</h3>
+            <p class="text-brand-muted text-sm sm:text-[15px] leading-relaxed" data-i18n="step3Desc">
+              Confirm pricing, availability, and your preferred store collection or delivery arrangement directly with the pharmacy.
+            </p>
+          </div>
+        </div>
+
+        <!-- Prominent WhatsApp Conversion Banner -->
+        <div class="mt-12 reveal bg-brand-primary rounded-3xl p-7 sm:p-10 text-white flex flex-col lg:flex-row items-center justify-between gap-6 shadow-cta">
+          <div class="text-center lg:text-left max-w-xl">
+            <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2" data-i18n="orderBannerTitle">Need to check a medicine right now?</h3>
+            <p class="text-white/85 text-sm sm:text-base" data-i18n="orderBannerDesc">Send us a quick message on WhatsApp and our pharmacy desk will assist you with availability.</p>
+          </div>
+          <div class="flex flex-col sm:flex-row items-center gap-3 w-full lg:w-auto">
+            <a href="#" data-wa-link class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-white hover:bg-brand-mint text-brand-primary font-bold text-base shadow-sm transition-all">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42z"/></svg>
+              <span data-i18n="orderBannerWa">Start WhatsApp Enquiry</span>
+            </a>
+            <a href="tel:+919977963272" data-phone-link class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-brand-dark/50 hover:bg-brand-dark border border-white/20 text-white font-bold text-base transition-all">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+91 99779 63272</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: WHY CHOOSE US ==================== -->
+    <section id="why-us" class="py-20 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <!-- Left Intro -->
+          <div class="lg:col-span-5 reveal">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-brand-mint text-brand-primary text-xs font-bold uppercase tracking-wider mb-3" data-i18n="whyTag">Why Choose Us</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-charcoal tracking-tight mb-5" data-i18n="whyTitle">
+              Personal, Reliable Care Right in Your Neighbourhood
+            </h2>
+            <p class="text-brand-muted text-base sm:text-lg leading-relaxed mb-7" data-i18n="whySubtitle">
+              At Shree Nakoda Medicose, we focus on making medicine enquiries straightforward, transparent, and convenient for families across Mandsaur.
+            </p>
+            <div class="p-5 rounded-2xl bg-brand-mint border border-brand-border">
+              <div class="flex items-center gap-3 mb-2">
+                <div class="w-9 h-9 rounded-xl bg-brand-primary text-white flex items-center justify-center">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <p class="font-bold text-brand-charcoal text-base" data-i18n="whyPromiseTitle">Direct Local Assistance</p>
+              </div>
+              <p class="text-sm text-brand-muted leading-relaxed" data-i18n="whyPromiseDesc">
+                Speak directly with our pharmacy on Geeta Bhawan Road—no call centres, no automated menus, just helpful local service.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Feature List -->
+          <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+            <!-- Feature 1 -->
+            <div class="reveal p-6 rounded-3xl border border-brand-border bg-white shadow-card">
+              <div class="w-10 h-10 rounded-xl bg-brand-mint text-brand-primary flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <h3 class="font-bold text-brand-charcoal text-lg mb-1.5" data-i18n="why1Title">Convenient Neighbourhood Location</h3>
+              <p class="text-sm text-brand-muted leading-relaxed" data-i18n="why1Desc">Easy to locate on Geeta Bhawan Road, Near Jain Mandir in Nai Abaadi, Mandsaur.</p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="reveal p-6 rounded-3xl border border-brand-border bg-white shadow-card">
+              <div class="w-10 h-10 rounded-xl bg-brand-mint text-brand-primary flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <h3 class="font-bold text-brand-charcoal text-lg mb-1.5" data-i18n="why2Title">Easy Communication</h3>
+              <p class="text-sm text-brand-muted leading-relaxed" data-i18n="why2Desc">Reach us quickly via a single tap on WhatsApp or phone call whenever you have a question.</p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="reveal p-6 rounded-3xl border border-brand-border bg-white shadow-card">
+              <div class="w-10 h-10 rounded-xl bg-brand-mint text-brand-primary flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3 class="font-bold text-brand-charcoal text-lg mb-1.5" data-i18n="why3Title">Personalised Assistance</h3>
+              <p class="text-sm text-brand-muted leading-relaxed" data-i18n="why3Desc">Friendly, attentive support tailored to your family's regular medicine and healthcare enquiries.</p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="reveal p-6 rounded-3xl border border-brand-border bg-white shadow-card">
+              <div class="w-10 h-10 rounded-xl bg-brand-mint text-brand-primary flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <h3 class="font-bold text-brand-charcoal text-lg mb-1.5" data-i18n="why4Title">Simple Medicine Enquiries</h3>
+              <p class="text-sm text-brand-muted leading-relaxed" data-i18n="why4Desc">Confirm stock and pricing ahead of time so your visit or delivery arrangement is hassle-free.</p>
+            </div>
+
+            <!-- Feature 5 (Full Width on SM+) -->
+            <div class="reveal sm:col-span-2 p-6 rounded-3xl border border-brand-border bg-brand-mint/50 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+              <div class="w-11 h-11 rounded-xl bg-white border border-brand-border text-brand-primary flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <div>
+                <h3 class="font-bold text-brand-charcoal text-lg mb-1" data-i18n="why5Title">Customer-Focused Service</h3>
+                <p class="text-sm text-brand-muted leading-relaxed" data-i18n="why5Desc">Respectful, transparent service focused on building long-term trust with our Mandsaur community.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: LOCATION ==================== -->
+    <section id="location" class="py-20 sm:py-24 bg-brand-mint border-y border-brand-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto text-center mb-12 reveal">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-white border border-brand-border text-brand-primary text-xs font-bold uppercase tracking-wider mb-3" data-i18n="locTag">Store Location</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-charcoal tracking-tight mb-3" data-i18n="locTitle">
+            Visit Shree Nakoda Medicose
+          </h2>
+          <p class="text-brand-muted text-base sm:text-lg" data-i18n="locSubtitle">
+            Conveniently situated in Nai Abaadi, Mandsaur. Easy to find near Jain Mandir on Geeta Bhawan Road.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-7 items-stretch">
+          <!-- Address & Actions Card -->
+          <div class="lg:col-span-5 reveal bg-white rounded-3xl border border-brand-border p-7 sm:p-8 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-mint text-brand-primary text-xs font-bold mb-5">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="locLandmarkBadge">Near Jain Mandir</span>
+              </div>
+
+              <h3 class="text-xl font-extrabold text-brand-charcoal mb-3" data-i18n="brandName">Shree Nakoda Medicose</h3>
+
+              <address class="not-italic text-brand-muted text-base leading-relaxed mb-6" data-i18n="fullAddress">
+                Geeta Bhawan Road, Near Jain Mandir,<br />
+                Nai Abaadi, Mandsaur,<br />
+                Madhya Pradesh – 458001, India.
+              </address>
+
+              <!-- Store Timings Preview (Configurable) -->
+              <div class="p-4 rounded-2xl bg-brand-mint/70 border border-brand-border mb-7">
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-2" data-i18n="hoursHeading">Store Timings</p>
+                <div id="location-hours-list" class="space-y-1.5 text-sm text-brand-charcoal"></div>
+                <p class="text-[11px] text-brand-muted mt-2" data-i18n="hoursNote">*Please call or message on WhatsApp to confirm timings on holidays.</p>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="space-y-3">
+              <a href="#" data-directions-link target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-2xl bg-brand-primary hover:bg-brand-dark text-white font-bold text-sm shadow-sm transition-all">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                <span data-i18n="btnDirections">Get Directions on Google Maps</span>
+              </a>
+
+              <div class="grid grid-cols-2 gap-3">
+                <a href="tel:+919977963272" data-phone-link class="inline-flex items-center justify-center gap-2 py-3 px-4 rounded-2xl bg-white hover:bg-brand-mint border border-brand-border hover:border-brand-primary text-brand-charcoal font-bold text-sm transition-all">
+                  <svg class="w-4 h-4 text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span data-i18n="headerCall">Call Now</span>
+                </a>
+
+                <a href="#" data-wa-link class="inline-flex items-center justify-center gap-2 py-3 px-4 rounded-2xl bg-brand-secondary hover:bg-brand-primary text-white font-bold text-sm transition-all">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42z"/></svg>
+                  <span data-i18n="headerWa">WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Google Map -->
+          <div class="lg:col-span-7 reveal rounded-3xl overflow-hidden border border-brand-border shadow-card bg-white min-h-[340px] sm:min-h-[420px] flex flex-col">
+            <iframe
+              title="Shree Nakoda Medicose Location Map in Mandsaur"
+              class="w-full h-full flex-1 min-h-[340px] sm:min-h-[420px]"
+              style="border:0;"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Shree%20Nakoda%20Medicose,%20Geeta%20Bhawan%20Road,%20Near%20Jain%20Mandir,%20Nai%20Abaadi,%20Mandsaur,%20Madhya%20Pradesh%20458001&t=&z=16&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 7: CONTACT SECTION ==================== -->
+    <section id="contact" class="py-20 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto text-center mb-14 reveal">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-brand-mint text-brand-primary text-xs font-bold uppercase tracking-wider mb-3" data-i18n="contactTag">Get in Touch</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-charcoal tracking-tight mb-4" data-i18n="contactTitle">
+            Contact Shree Nakoda Medicose
+          </h2>
+          <p class="text-brand-muted text-base sm:text-lg" data-i18n="contactSubtitle">
+            Have a question about medicine availability or delivery? Call, WhatsApp, or send us an enquiry below.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <!-- Contact Details Column -->
+          <div class="lg:col-span-5 space-y-5 reveal">
+            <!-- Phone Card -->
+            <a href="tel:+919977963272" data-phone-link class="flex items-start gap-4 p-6 rounded-3xl border border-brand-border bg-white hover:border-brand-primary shadow-card transition-all group">
+              <div class="w-12 h-12 rounded-2xl bg-brand-mint text-brand-primary flex items-center justify-center shrink-0 group-hover:bg-brand-primary group-hover:text-white transition-colors">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-1" data-i18n="contactPhoneLabel">Phone Number</p>
+                <p class="text-lg font-extrabold text-brand-charcoal">+91 99779 63272</p>
+                <p class="text-xs text-brand-muted mt-1" data-i18n="contactPhoneHint">Tap to call the pharmacy directly</p>
+              </div>
+            </a>
+
+            <!-- WhatsApp Card -->
+            <a href="#" data-wa-link class="flex items-start gap-4 p-6 rounded-3xl border border-brand-border bg-brand-mint/60 hover:border-brand-primary shadow-card transition-all group">
+              <div class="w-12 h-12 rounded-2xl bg-brand-secondary text-white flex items-center justify-center shrink-0 group-hover:bg-brand-primary transition-colors">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-1" data-i18n="contactWaLabel">WhatsApp Enquiries</p>
+                <p class="text-lg font-extrabold text-brand-charcoal" data-i18n="contactWaAction">Message on WhatsApp</p>
+                <p class="text-xs text-brand-muted mt-1" data-i18n="contactWaHint">Send medicine names or prescription photos</p>
+              </div>
+            </a>
+
+            <!-- Address & Configurable Opening Hours Card -->
+            <div class="p-6 rounded-3xl border border-brand-border bg-white shadow-card space-y-5">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-1.5" data-i18n="contactAddrLabel">Shop Address</p>
+                <p class="text-sm text-brand-charcoal leading-relaxed font-medium" data-i18n="fullAddressFlat">
+                  Geeta Bhawan Road, Near Jain Mandir, Nai Abaadi, Mandsaur, Madhya Pradesh – 458001, India.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-brand-border">
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-2" data-i18n="hoursHeading">Store Timings</p>
+                <div id="contact-hours-list" class="space-y-1.5 text-sm text-brand-charcoal"></div>
+                <p class="text-[11px] text-brand-muted mt-2" data-i18n="hoursNote">*Please call or message on WhatsApp to confirm timings on holidays.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Enquiry Form Column -->
+          <div class="lg:col-span-7 reveal bg-white rounded-3xl border border-brand-border p-7 sm:p-9 shadow-soft">
+            <h3 class="text-2xl font-extrabold text-brand-charcoal mb-2" data-i18n="formTitle">Send a Medicine Enquiry</h3>
+            <p class="text-sm text-brand-muted mb-6" data-i18n="formSubtitle">Fill in your details below and we will prepare your enquiry to send directly via WhatsApp for the fastest response.</p>
+
+            <form id="enquiry-form" novalidate class="space-y-5">
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="cust-name" class="block text-sm font-semibold text-brand-charcoal mb-1.5" data-i18n="formNameLabel">Your Name *</label>
+                  <input type="text" id="cust-name" name="name" required placeholder="e.g., Rajesh Sharma" data-i18n-placeholder="formNamePh" class="w-full px-4 py-3.5 rounded-xl bg-brand-mint/40 border border-brand-border text-sm text-brand-charcoal focus:outline-none focus:border-brand-primary focus:bg-white transition-all" />
+                  <p id="err-name" class="hidden text-xs text-red-600 mt-1" data-i18n="errName">Please enter your name.</p>
+                </div>
+
+                <div>
+                  <label for="cust-phone" class="block text-sm font-semibold text-brand-charcoal mb-1.5" data-i18n="formPhoneLabel">Mobile Number *</label>
+                  <input type="tel" id="cust-phone" name="phone" required placeholder="10-digit mobile number" data-i18n-placeholder="formPhonePh" class="w-full px-4 py-3.5 rounded-xl bg-brand-mint/40 border border-brand-border text-sm text-brand-charcoal focus:outline-none focus:border-brand-primary focus:bg-white transition-all" />
+                  <p id="err-phone" class="hidden text-xs text-red-600 mt-1" data-i18n="errPhone">Please enter a valid 10-digit mobile number.</p>
+                </div>
+              </div>
+
+              <div>
+                <label for="enquiry-type" class="block text-sm font-semibold text-brand-charcoal mb-1.5" data-i18n="formTypeLabel">Enquiry Type</label>
+                <select id="enquiry-type" name="type" class="w-full px-4 py-3.5 rounded-xl bg-brand-mint/40 border border-brand-border text-sm text-brand-charcoal focus:outline-none focus:border-brand-primary focus:bg-white transition-all">
+                  <option value="Medicine Availability Enquiry" data-i18n="opt1">Medicine Availability Enquiry</option>
+                  <option value="Prescription-Based Medicine Request" data-i18n="opt2">Prescription-Based Medicine Request</option>
+                  <option value="Healthcare Essentials / Personal Care" data-i18n="opt3">Healthcare Essentials / Personal Care</option>
+                  <option value="Delivery Enquiry in Mandsaur" data-i18n="opt4">Delivery Enquiry in Mandsaur</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="cust-message" class="block text-sm font-semibold text-brand-charcoal mb-1.5" data-i18n="formMsgLabel">Medicine Name / Message *</label>
+                <textarea id="cust-message" name="message" rows="4" required placeholder="Mention the medicine name(s), quantity, or your question..." data-i18n-placeholder="formMsgPh" class="w-full px-4 py-3.5 rounded-xl bg-brand-mint/40 border border-brand-border text-sm text-brand-charcoal focus:outline-none focus:border-brand-primary focus:bg-white transition-all resize-none"></textarea>
+                <p id="err-message" class="hidden text-xs text-red-600 mt-1" data-i18n="errMsg">Please enter your medicine name or enquiry details.</p>
+              </div>
+
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-2.5 py-4 px-6 rounded-2xl bg-brand-primary hover:bg-brand-dark text-white font-bold text-base shadow-cta transition-all">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42z"/></svg>
+                <span data-i18n="formSubmit">Send Enquiry via WhatsApp</span>
+              </button>
+
+              <!-- Form Confirmation Feedback -->
+              <div id="form-success" class="hidden p-4 rounded-2xl bg-brand-mint border border-brand-primary/30 text-sm text-brand-charcoal">
+                <p class="font-bold text-brand-primary mb-1" data-i18n="formSuccessTitle">Enquiry Ready!</p>
+                <p class="text-brand-muted mb-3" data-i18n="formSuccessDesc">WhatsApp has been opened with your enquiry details. If it did not open automatically, tap the button below.</p>
+                <a id="manual-wa-trigger" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-bold text-white bg-brand-primary px-4 py-2 rounded-xl hover:bg-brand-dark transition-colors">
+                  <span data-i18n="formSuccessBtn">Open WhatsApp Now</span>
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== SECTION 8: FOOTER ==================== -->
+  <footer class="bg-brand-charcoal text-white pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <!-- Brand Column -->
+        <div class="lg:col-span-4">
+          <a href="#top" class="inline-flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-brand-primary flex items-center justify-center">
+              <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3z"/></svg>
+            </div>
+            <div>
+              <span class="block font-extrabold text-lg text-white leading-tight" data-i18n="brandName">Shree Nakoda Medicose</span>
+              <span class="block text-xs text-emerald-300 font-medium" data-i18n="footerTagline">Trusted Pharmacy in Mandsaur</span>
+            </div>
+          </a>
+          <p class="text-sm text-white/70 leading-relaxed mb-5" data-i18n="footerDesc">
+            Your local neighbourhood medical store in Nai Abaadi, Mandsaur, assisting families with medicine enquiries and convenient WhatsApp communication.
+          </p>
+          <div class="flex items-center gap-2.5">
+            <a href="#" data-wa-link class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-secondary hover:bg-brand-primary text-white text-xs font-bold transition-colors">
+              <span data-i18n="headerWa">WhatsApp</span>
+            </a>
+            <a href="tel:+919977963272" data-phone-link class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors">
+              <span data-i18n="headerCall">Call Now</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-2">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-emerald-300 mb-4" data-i18n="footerLinksTitle">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm text-white/75">
+            <li><a href="#services" class="hover:text-white transition-colors" data-i18n="navServices">Services</a></li>
+            <li><a href="#how-to-order" class="hover:text-white transition-colors" data-i18n="navOrder">How to Order</a></li>
+            <li><a href="#why-us" class="hover:text-white transition-colors" data-i18n="navWhyUs">Why Us</a></li>
+            <li><a href="#location" class="hover:text-white transition-colors" data-i18n="navLocation">Location</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Address -->
+        <div class="lg:col-span-4">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-emerald-300 mb-4" data-i18n="footerContactTitle">Store Address &amp; Contact</h3>
+          <p class="text-sm text-white/75 leading-relaxed mb-3" data-i18n="fullAddressFlat">
+            Geeta Bhawan Road, Near Jain Mandir, Nai Abaadi, Mandsaur, Madhya Pradesh – 458001, India.
+          </p>
+          <p class="text-sm text-white font-semibold mb-2">
+            <a href="tel:+919977963272" data-phone-link class="hover:text-emerald-300 transition-colors">+91 99779 63272</a>
+          </p>
+          <a href="#" data-directions-link target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-300 hover:text-white transition-colors">
+            <span data-i18n="btnDirectionsShort">Get Directions on Google Maps</span> →
+          </a>
+        </div>
+
+        <!-- Legal -->
+        <div class="lg:col-span-2">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-emerald-300 mb-4" data-i18n="footerLegalTitle">Information</h3>
+          <ul class="space-y-2.5 text-sm text-white/75">
+            <li><button type="button" onclick="openModal('privacy')" class="hover:text-white transition-colors text-left" data-i18n="privacyLink">Privacy Policy</button></li>
+            <li><button type="button" onclick="openModal('terms')" class="hover:text-white transition-colors text-left" data-i18n="termsLink">Terms &amp; Conditions</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Medical & Availability Disclaimer -->
+      <div class="py-6 border-b border-white/10">
+        <p class="text-xs text-white/60 leading-relaxed" data-i18n="medicalDisclaimer">
+          <strong class="text-white/80">Medical &amp; Availability Disclaimer:</strong> Medicine and product availability is subject to confirmation by Shree Nakoda Medicose. Prescription medicines are dispensed strictly against a valid prescription from a registered medical practitioner. Information on this website is for general enquiry convenience only and does not constitute medical advice—please consult a qualified healthcare professional for diagnosis, treatment, or medical advice.
+        </p>
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/55">
+        <p>© <span id="current-year"></span> <span data-i18n="brandName">Shree Nakoda Medicose</span>, Mandsaur. <span data-i18n="allRights">All rights reserved.</span></p>
+        <p data-i18n="footerLocalNote">Serving Nai Abaadi &amp; Mandsaur, Madhya Pradesh</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP BUTTON (DESKTOP / TABLET) ==================== -->
+  <a href="#" data-wa-link aria-label="Chat with Shree Nakoda Medicose on WhatsApp" class="hidden md:flex fixed bottom-6 right-6 z-40 items-center gap-2.5 bg-brand-secondary hover:bg-brand-primary text-white pl-4 pr-5 py-3.5 rounded-full shadow-cta transition-all hover:-translate-y-0.5 wa-pulse">
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42z"/></svg>
+    <span class="font-bold text-sm" data-i18n="floatingWa">WhatsApp Us</span>
+  </a>
+
+  <!-- ==================== STICKY MOBILE BOTTOM ACTION BAR ==================== -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-t border-brand-border shadow-[0_-6px_20px_rgba(23,43,38,0.08)] px-2 py-2">
+    <div class="grid grid-cols-3 gap-2">
+      <a href="tel:+919977963272" data-phone-link class="flex flex-col items-center justify-center py-2 rounded-xl bg-brand-mint text-brand-primary active:scale-95 transition-transform">
+        <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="text-[11px] font-bold" data-i18n="mobCall">Call</span>
+      </a>
+
+      <a href="#" data-wa-link class="flex flex-col items-center justify-center py-2 rounded-xl bg-brand-primary text-white shadow-sm active:scale-95 transition-transform">
+        <svg class="w-5 h-5 mb-0.5 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42z"/></svg>
+        <span class="text-[11px] font-bold" data-i18n="mobWa">WhatsApp</span>
+      </a>
+
+      <a href="#" data-directions-link target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center py-2 rounded-xl bg-brand-mint text-brand-primary active:scale-95 transition-transform">
+        <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        <span class="text-[11px] font-bold" data-i18n="mobDir">Directions</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ==================== LEGAL MODAL (PRIVACY POLICY & TERMS) ==================== -->
+  <div id="legal-modal" class="hidden fixed inset-0 z-[60] flex items-center justify-center p-4 bg-brand-charcoal/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl max-w-xl w-full max-h-[82vh] flex flex-col shadow-2xl border border-brand-border overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-brand-border">
+        <h3 id="modal-title" class="text-lg font-extrabold text-brand-charcoal"></h3>
+        <button type="button" onclick="closeModal()" aria-label="Close modal" class="p-2 rounded-xl hover:bg-brand-mint text-brand-muted hover:text-brand-charcoal transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div id="modal-body" class="p-6 overflow-y-auto text-sm text-brand-muted leading-relaxed space-y-3"></div>
+      <div class="px-6 py-4 border-t border-brand-border bg-brand-mint/40 flex justify-end">
+        <button type="button" onclick="closeModal()" class="px-5 py-2.5 rounded-xl bg-brand-primary text-white text-sm font-bold hover:bg-brand-dark transition-colors" data-i18n="modalClose">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    /**
+     * EASY-TO-UPDATE BUSINESS CONFIGURATION
+     * Update phone, WhatsApp number, or opening hours here in one place.
+     */
+    const BUSINESS_CONFIG = {
+      name: 'Shree Nakoda Medicose',
+      phoneDisplay: '+91 99779 63272',
+      phoneTel: '+919977963272',
+      // Verify WhatsApp business number before live deployment if different
+      whatsappNumber: '919977963272',
+      defaultWhatsAppMessage: {
+        en: 'Hello Shree Nakoda Medicose! I would like to enquire about medicine availability. Please assist me.',
+        hi: 'नमस्ते श्री नाकोड़ा मेडिकोज़! मुझे दवाई की उपलब्धता के बारे में जानकारी चाहिए। कृपया मेरी मदद करें।'
+      },
+      mapsDirectionsUrl: 'https://www.google.com/maps/search/?api=1&query=Shree+Nakoda+Medicose,+Geeta+Bhawan+Road,+Near+Jain+Mandir,+Nai+Abaadi,+Mandsaur,+Madhya+Pradesh+458001',
+      // Configurable business hours (update easily anytime)
+      hours: [
+        { daysEn: 'Monday – Saturday', daysHi: 'सोमवार – शनिवार', timeEn: 'Confirm via Call / WhatsApp', timeHi: 'कॉल या व्हाट्सएप पर समय पुष्टि करें' },
+        { daysEn: 'Sunday & Holidays', daysHi: 'रविवार व अवकाश', timeEn: 'Subject to store schedule', timeHi: 'स्टोर समय के अनुसार' }
+      ]
+    };
+
+    /**
+     * BILINGUAL DICTIONARY (Natural English & Natural Local Hindi for Mandsaur)
+     */
+    const TRANSLATIONS = {
+      en: {
+        brandName: 'Shree Nakoda Medicose',
+        brandSub: 'Nai Abaadi, Mandsaur',
+        navServices: 'Services',
+        navOrder: 'How to Order',
+        navWhyUs: 'Why Us',
+        navLocation: 'Location',
+        navContact: 'Contact',
+        headerCall: 'Call Now',
+        headerWa: 'WhatsApp',
+        heroBadge: 'Geeta Bhawan Road, Near Jain Mandir, Mandsaur',
+        heroTitle: 'Your Trusted Pharmacy, Just Around the Corner.',
+        heroSubtitle: 'Your neighbourhood pharmacy in Mandsaur, here to help you with medicine enquiries and convenient ordering.',
+        ctaWaPrimary: 'Order on WhatsApp',
+        ctaCallSecondary: 'Call Pharmacy',
+        heroReviews: '(2 Google Reviews)',
+        heroLocShort: 'Nai Abaadi, Mandsaur – 458001',
+        cardCategory: 'Medical Store • Mandsaur',
+        cardDirect: 'Direct Desk',
+        quickEnqLabel: 'Quick Medicine Enquiry',
+        quickEnqHint: 'Type a medicine name or enquiry below to message us directly on WhatsApp:',
+        quickEnqPlaceholder: 'e.g., Medicine name or prescription query...',
+        quickEnqBtn: 'Check Availability on WhatsApp',
+        heroCardCall: 'Phone',
+        heroCardStore: 'Store Location',
+        heroCardLandmark: 'Near Jain Mandir',
+        floatRatingTitle: 'Google Rated',
+        floatRatingSub: '5.0 ★ (2 Reviews)',
+        trust1Title: '5.0 Google Rating',
+        trust1Desc: 'Rated 5.0 stars based on 2 Google reviews.',
+        trust2Title: 'Local Neighbourhood Store',
+        trust2Desc: 'Dependable pharmacy serving Nai Abaadi residents.',
+        trust3Title: 'Easy Phone & WhatsApp',
+        trust3Desc: 'Quick enquiries without complicated apps or forms.',
+        trust4Title: 'Convenient Mandsaur Location',
+        trust4Desc: 'Geeta Bhawan Road, right near Jain Mandir.',
+        servicesTag: 'What We Offer',
+        servicesTitle: 'Everyday Pharmacy Support, Made Simple',
+        servicesSubtitle: 'Reach out to confirm availability, share your prescription, or enquire about healthcare essentials directly with our pharmacy.',
+        srv1Title: 'Medicine Enquiries',
+        srv1Desc: 'Check medicine availability before stepping out. Call or message us with your requirement for a prompt response.',
+        srv1Cta: 'Enquire on WhatsApp',
+        srv2Title: 'Prescription-Based Requests',
+        srv2Desc: "Share a clear photo of your doctor's prescription on WhatsApp so we can confirm availability and assist you smoothly.",
+        srv2Cta: 'Share Prescription',
+        srv3Title: 'Healthcare Essentials',
+        srv3Desc: 'Enquire about everyday family healthcare essentials and wellness items available at our Mandsaur store.',
+        srv3Cta: 'Ask Availability',
+        srv4Title: 'Personal Care Products',
+        srv4Desc: 'Check with us for daily hygiene, skincare, and personal care items for your household needs.',
+        srv4Cta: 'Enquire Now',
+        srv5Title: 'Medicine Availability Assistance',
+        srv5Desc: 'Looking for a specific medicine? Message us first so we can verify stock and save you an unnecessary trip.',
+        srv5Cta: 'Check Stock',
+        srv6Title: 'Delivery Enquiries',
+        srv6Desc: 'Confirm whether local delivery or quick counter pickup can be arranged for your order via WhatsApp.',
+        srv6Cta: 'Ask About Delivery',
+        servicesDisclaimer: "Note: All product and medicine availability is subject to confirmation by the pharmacy. Prescription medicines require a valid doctor's prescription.",
+        orderTag: 'Simple 3-Step Process',
+        orderTitle: 'How to Enquire & Order Medicines',
+        orderSubtitle: 'No downloads, no sign-ups. Just a simple call or WhatsApp message to get started.',
+        step1Badge: 'Step 1',
+        step1Title: 'Contact Us',
+        step1Desc: 'Call us directly on +91 99779 63272 or tap the WhatsApp button to start a conversation with Shree Nakoda Medicose.',
+        step2Badge: 'Step 2',
+        step2Title: 'Share Your Requirement',
+        step2Desc: 'Send your medicine name or a clear photo of your prescription on WhatsApp so we can verify stock availability.',
+        step3Badge: 'Step 3',
+        step3Title: 'Confirm Your Order',
+        step3Desc: 'Confirm pricing, availability, and your preferred store collection or delivery arrangement directly with the pharmacy.',
+        orderBannerTitle: 'Need to check a medicine right now?',
+        orderBannerDesc: 'Send us a quick message on WhatsApp and our pharmacy desk will assist you with availability.',
+        orderBannerWa: 'Start WhatsApp Enquiry',
+        whyTag: 'Why Choose Us',
+        whyTitle: 'Personal, Reliable Care Right in Your Neighbourhood',
+        whySubtitle: 'At Shree Nakoda Medicose, we focus on making medicine enquiries straightforward, transparent, and convenient for families across Mandsaur.',
+        whyPromiseTitle: 'Direct Local Assistance',
+        whyPromiseDesc: 'Speak directly with our pharmacy on Geeta Bhawan Road—no call centres, no automated menus, just helpful local service.',
+        why1Title: 'Convenient Neighbourhood Location',
+        why1Desc: 'Easy to locate on Geeta Bhawan Road, Near Jain Mandir in Nai Abaadi, Mandsaur.',
+        why2Title: 'Easy Communication',
+        why2Desc: 'Reach us quickly via a single tap on WhatsApp or phone call whenever you have a question.',
+        why3Title: 'Personalised Assistance',
+        why3Desc: "Friendly, attentive support tailored to your family's regular medicine and healthcare enquiries.",
+        why4Title: 'Simple Medicine Enquiries',
+        why4Desc: 'Confirm stock and pricing ahead of time so your visit or delivery arrangement is hassle-free.',
+        why5Title: 'Customer-Focused Service',
+        why5Desc: 'Respectful, transparent service focused on building long-term trust with our Mandsaur community.',
+        locTag: 'Store Location',
+        locTitle: 'Visit Shree Nakoda Medicose',
+        locSubtitle: 'Conveniently situated in Nai Abaadi, Mandsaur. Easy to find near Jain Mandir on Geeta Bhawan Road.',
+        locLandmarkBadge: 'Near Jain Mandir',
+        fullAddress: 'Geeta Bhawan Road, Near Jain Mandir,<br />Nai Abaadi, Mandsaur,<br />Madhya Pradesh – 458001, India.',
+        fullAddressFlat: 'Geeta Bhawan Road, Near Jain Mandir, Nai Abaadi, Mandsaur, Madhya Pradesh – 458001, India.',
+        hoursHeading: 'Store Timings',
+        hoursNote: '*Please call or message on WhatsApp to confirm timings on holidays.',
+        btnDirections: 'Get Directions on Google Maps',
+        btnDirectionsShort: 'Get Directions on Google Maps',
+        contactTag: 'Get in Touch',
+        contactTitle: 'Contact Shree Nakoda Medicose',
+        contactSubtitle: 'Have a question about medicine availability or delivery? Call, WhatsApp, or send us an enquiry below.',
+        contactPhoneLabel: 'Phone Number',
+        contactPhoneHint: 'Tap to call the pharmacy directly',
+        contactWaLabel: 'WhatsApp Enquiries',
+        contactWaAction: 'Message on WhatsApp',
+        contactWaHint: 'Send medicine names or prescription photos',
+        contactAddrLabel: 'Shop Address',
+        formTitle: 'Send a Medicine Enquiry',
+        formSubtitle: 'Fill in your details below and we will prepare your enquiry to send directly via WhatsApp for the fastest response.',
+        formNameLabel: 'Your Name *',
+        formNamePh: 'e.g., Rajesh Sharma',
+        errName: 'Please enter your name.',
+        formPhoneLabel: 'Mobile Number *',
+        formPhonePh: '10-digit mobile number',
+        errPhone: 'Please enter a valid 10-digit mobile number.',
+        formTypeLabel: 'Enquiry Type',
+        opt1: 'Medicine Availability Enquiry',
+        opt2: 'Prescription-Based Medicine Request',
+        opt3: 'Healthcare Essentials / Personal Care',
+        opt4: 'Delivery Enquiry in Mandsaur',
+        formMsgLabel: 'Medicine Name / Message *',
+        formMsgPh: 'Mention the medicine name(s), quantity, or your question...',
+        errMsg: 'Please enter your medicine name or enquiry details.',
+        formSubmit: 'Send Enquiry via WhatsApp',
+        formSuccessTitle: 'Enquiry Ready!',
+        formSuccessDesc: 'WhatsApp has been opened with your enquiry details. If it did not open automatically, tap the button below.',
+        formSuccessBtn: 'Open WhatsApp Now',
+        footerTagline: 'Trusted Pharmacy in Mandsaur',
+        footerDesc: 'Your local neighbourhood medical store in Nai Abaadi, Mandsaur, assisting families with medicine enquiries and convenient WhatsApp communication.',
+        footerLinksTitle: 'Quick Links',
+        footerContactTitle: 'Store Address & Contact',
+        footerLegalTitle: 'Information',
+        privacyLink: 'Privacy Policy',
+        termsLink: 'Terms & Conditions',
+        medicalDisclaimer: '<strong class="text-white/80">Medical &amp; Availability Disclaimer:</strong> Medicine and product availability is subject to confirmation by Shree Nakoda Medicose. Prescription medicines are dispensed strictly against a valid prescription from a registered medical practitioner. Information on this website is for general enquiry convenience only and does not constitute medical advice—please consult a qualified healthcare professional for diagnosis, treatment, or medical advice.',
+        allRights: 'All rights reserved.',
+        footerLocalNote: 'Serving Nai Abaadi & Mandsaur, Madhya Pradesh',
+        floatingWa: 'WhatsApp Us',
+        mobCall: 'Call',
+        mobWa: 'WhatsApp',
+        mobDir: 'Directions',
+        modalClose: 'Close'
+      },
+      hi: {
+        brandName: 'श्री नाकोड़ा मेडिकोज़',
+        brandSub: 'नई आबादी, मंदसौर',
+        navServices: 'सेवाएं',
+        navOrder: 'ऑर्डर कैसे करें',
+        navWhyUs: 'हमारी विशेषताएं',
+        navLocation: 'पता व लोकेशन',
+        navContact: 'संपर्क करें',
+        headerCall: 'कॉल करें',
+        headerWa: 'व्हाट्सएप',
+        heroBadge: 'गीता भवन रोड, जैन मंदिर के पास, मंदसौर',
+        heroTitle: 'आपका भरोसेमंद मेडिकल स्टोर, अब आपके बिल्कुल पास।',
+        heroSubtitle: 'मंदसौर में आपका अपना स्थानीय मेडिकल स्टोर — दवाई की जानकारी और आसान ऑर्डर के लिए हमेशा आपकी सेवा में।',
+        ctaWaPrimary: 'व्हाट्सएप पर ऑर्डर करें',
+        ctaCallSecondary: 'मेडिकल स्टोर पर कॉल करें',
+        heroReviews: '(2 गूगल रिव्यू)',
+        heroLocShort: 'नई आबादी, मंदसौर – 458001',
+        cardCategory: 'मेडिकल स्टोर • मंदसौर',
+        cardDirect: 'सीधा संपर्क',
+        quickEnqLabel: 'तुरंत दवाई की जानकारी लें',
+        quickEnqHint: 'दवाई का नाम या अपना सवाल नीचे लिखें और सीधे व्हाट्सएप पर पूछें:',
+        quickEnqPlaceholder: 'जैसे: दवाई का नाम या पर्ची से जुड़ा सवाल...',
+        quickEnqBtn: 'व्हाट्सएप पर उपलब्धता पूछें',
+        heroCardCall: 'फ़ोन नंबर',
+        heroCardStore: 'दुकान का पता',
+        heroCardLandmark: 'जैन मंदिर के पास',
+        floatRatingTitle: 'गूगल रेटिंग',
+        floatRatingSub: '5.0 ★ (2 रिव्यू)',
+        trust1Title: '5.0 गूगल रेटिंग',
+        trust1Desc: '2 गूगल रिव्यू के आधार पर 5.0 स्टार रेटिंग।',
+        trust2Title: 'आपका स्थानीय मेडिकल स्टोर',
+        trust2Desc: 'नई आबादी और मंदसौर के परिवारों के लिए विश्वसनीय सेवा।',
+        trust3Title: 'आसान फ़ोन व व्हाट्सएप सुविधा',
+        trust3Desc: 'बिना किसी झंझट या ऐप के सीधे बात करें और पूछें।',
+        trust4Title: 'मंदसौर में आसान लोकेशन',
+        trust4Desc: 'गीता भवन रोड, जैन मंदिर के बिल्कुल पास।',
+        servicesTag: 'हमारी सेवाएं',
+        servicesTitle: 'आपकी ज़रूरत के अनुसार आसान मेडिकल सहायता',
+        servicesSubtitle: 'दवाई की उपलब्धता जानने, डॉक्टर की पर्ची भेजने या हेल्थकेयर उत्पादों के बारे में पूछने के लिए हमसे सीधे संपर्क करें।',
+        srv1Title: 'दवाई की जानकारी (Enquiry)',
+        srv1Desc: 'घर से निकलने से पहले दवाई उपलब्ध है या नहीं, फ़ोन या व्हाट्सएप पर तुरंत जानकारी प्राप्त करें।',
+        srv1Cta: 'व्हाट्सएप पर पूछें',
+        srv2Title: 'डॉक्टर की पर्ची से दवाई',
+        srv2Desc: 'व्हाट्सएप पर अपनी डॉक्टर की पर्ची की साफ़ फोटो भेजें ताकि हम दवाई की उपलब्धता की पुष्टि कर सकें।',
+        srv2Cta: 'पर्ची भेजें',
+        srv3Title: 'हेल्थकेयर ज़रूरी सामान',
+        srv3Desc: 'परिवार की रोज़मर्रा की सेहत से जुड़े ज़रूरी उत्पादों की उपलब्धता के बारे में हमारे स्टोर से पूछें।',
+        srv3Cta: 'उपलब्धता जानें',
+        srv4Title: 'पर्सनल केयर उत्पाद',
+        srv4Desc: 'दैनिक स्वच्छता और पर्सनल केयर से जुड़े उत्पादों के लिए हमसे सीधे संपर्क करें।',
+        srv4Cta: 'अभी पूछें',
+        srv5Title: 'दवाई उपलब्धता सहायता',
+        srv5Desc: 'किसी खास दवाई की तलाश है? पहले हमें मैसेज करें ताकि हम स्टॉक चेक कर आपका समय बचा सकें।',
+        srv5Cta: 'स्टॉक पूछें',
+        srv6Title: 'डिलीवरी की जानकारी',
+        srv6Desc: 'अपने ऑर्डर के लिए लोकल डिलीवरी या स्टोर से पिकअप की सुविधा के बारे में व्हाट्सएप पर पूछें।',
+        srv6Cta: 'डिलीवरी के बारे में पूछें',
+        servicesDisclaimer: 'नोट: सभी दवाइयों और उत्पादों की उपलब्धता मेडिकल स्टोर द्वारा पुष्टि के अधीन है। प्रिस्क्रिप्शन दवाइयों के लिए डॉक्टर की मान्य पर्ची आवश्यक है।',
+        orderTag: 'आसान 3 चरण',
+        orderTitle: 'दवाई के लिए पूछताछ और ऑर्डर कैसे करें',
+        orderSubtitle: 'न कोई ऐप डाउनलोड, न कोई फॉर्म — बस एक कॉल या व्हाट्सएप मैसेज करें।',
+        step1Badge: 'चरण 1',
+        step1Title: 'हमसे संपर्क करें',
+        step1Desc: '+91 99779 63272 पर सीधे कॉल करें या व्हाट्सएप बटन दबाकर श्री नाकोड़ा मेडिकोज़ से बात शुरू करें।',
+        step2Badge: 'चरण 2',
+        step2Title: 'अपनी ज़रूरत बताएं',
+        step2Desc: 'दवाई का नाम लिखें या डॉक्टर की पर्ची की साफ़ फोटो व्हाट्सएप पर भेजें ताकि हम उपलब्धता बता सकें।',
+        step3Badge: 'चरण 3',
+        step3Title: 'ऑर्डर कन्फर्म करें',
+        step3Desc: 'स्टोर से कीमत, उपलब्धता और दुकान से लेने या डिलीवरी की व्यवस्था की पुष्टि करें।',
+        orderBannerTitle: 'क्या अभी किसी दवाई के बारे में पूछना है?',
+        orderBannerDesc: 'व्हाट्सएप पर एक छोटा सा मैसेज भेजें और हमारी टीम आपको तुरंत जानकारी देगी।',
+        orderBannerWa: 'व्हाट्सएप पर पूछताछ करें',
+        whyTag: 'हमें क्यों चुनें',
+        whyTitle: 'आपके मोहल्ले में भरोसेमंद और अपनत्व भरी सेवा',
+        whySubtitle: 'श्री नाकोड़ा मेडिकोज़ में हमारा प्रयास है कि मंदसौर के हर परिवार को दवाई की जानकारी सरल, स्पष्ट और समय पर मिले।',
+        whyPromiseTitle: 'सीधी स्थानीय मदद',
+        whyPromiseDesc: 'गीता भवन रोड स्थित हमारे मेडिकल स्टोर से सीधे बात करें — बिना किसी कॉल सेंटर या झंझट के।',
+        why1Title: 'सुविधाजनक लोकेशन',
+        why1Desc: 'नई आबादी, मंदसौर में गीता भवन रोड पर जैन मंदिर के पास आसानी से पहुँचा जा सकता है।',
+        why2Title: 'आसान संपर्क व्यवस्था',
+        why2Desc: 'जब भी ज़रूरत हो, एक क्लिक में फ़ोन कॉल या व्हाट्सएप पर हमसे जुड़ें।',
+        why3Title: 'व्यक्तिगत सहयोग',
+        why3Desc: 'आपके परिवार की नियमित दवाई और स्वास्थ्य ज़रूरतों के लिए विनम्र व व्यक्तिगत सहायता।',
+        why4Title: 'सरल दवाई पूछताछ',
+        why4Desc: 'पहले से स्टॉक और कीमत जान लें ताकि आपका समय बचे और काम आसान हो।',
+        why5Title: 'ग्राहक-केंद्रित सेवा',
+        why5Desc: 'मंदसौर के स्थानीय निवासियों के साथ भरोसे और पारदर्शिता का लंबा रिश्ता।',
+        locTag: 'स्टोर का पता',
+        locTitle: 'श्री नाकोड़ा मेडिकोज़ पधारें',
+        locSubtitle: 'नई आबादी, मंदसौर में गीता भवन रोड पर जैन मंदिर के पास स्थित।',
+        locLandmarkBadge: 'जैन मंदिर के पास',
+        fullAddress: 'गीता भवन रोड, जैन मंदिर के पास,<br />नई आबादी, मंदसौर,<br />मध्य प्रदेश – 458001, भारत।',
+        fullAddressFlat: 'गीता भवन रोड, जैन मंदिर के पास, नई आबादी, मंदसौर, मध्य प्रदेश – 458001, भारत।',
+        hoursHeading: 'दुकान का समय',
+        hoursNote: '*त्योहार या अवकाश के दिन समय की पुष्टि के लिए कृपया कॉल या व्हाट्सएप करें।',
+        btnDirections: 'गूगल मैप्स पर रास्ता देखें',
+        btnDirectionsShort: 'गूगल मैप्स पर रास्ता देखें',
+        contactTag: 'संपर्क करें',
+        contactTitle: 'श्री नाकोड़ा मेडिकोज़ से संपर्क करें',
+        contactSubtitle: 'दवाई की उपलब्धता या डिलीवरी से जुड़ा कोई भी सवाल हो, हमें कॉल करें, व्हाट्सएप करें या नीचे संदेश भेजें।',
+        contactPhoneLabel: 'फ़ोन नंबर',
+        contactPhoneHint: 'सीधे मेडिकल स्टोर पर कॉल करने के लिए टैप करें',
+        contactWaLabel: 'व्हाट्सएप पूछताछ',
+        contactWaAction: 'व्हाट्सएप पर मैसेज करें',
+        contactWaHint: 'दवाई का नाम या पर्ची की फोटो भेजें',
+        contactAddrLabel: 'दुकान का पूरा पता',
+        formTitle: 'दवाई के लिए संदेश भेजें',
+        formSubtitle: 'नीचे अपनी जानकारी भरें, हम आपका संदेश सीधे व्हाट्सएप पर भेजने के लिए तैयार कर देंगे।',
+        formNameLabel: 'आपका नाम *',
+        formNamePh: 'जैसे: राजेश शर्मा',
+        errName: 'कृपया अपना नाम लिखें।',
+        formPhoneLabel: 'मोबाइल नंबर *',
+        formPhonePh: '10 अंकों का मोबाइल नंबर',
+        errPhone: 'कृपया सही 10 अंकों का मोबाइल नंबर लिखें।',
+        formTypeLabel: 'पूछताछ का विषय',
+        opt1: 'दवाई की उपलब्धता की जानकारी',
+        opt2: 'डॉक्टर की पर्ची से दवाई की पूछताछ',
+        opt3: 'हेल्थकेयर व पर्सनल केयर उत्पाद',
+        opt4: 'मंदसौर में डिलीवरी की जानकारी',
+        formMsgLabel: 'दवाई का नाम / संदेश *',
+        formMsgPh: 'दवाई का नाम, मात्रा या अपना सवाल यहाँ लिखें...',
+        errMsg: 'कृपया दवाई का नाम या अपना संदेश लिखें।',
+        formSubmit: 'व्हाट्सएप पर संदेश भेजें',
+        formSuccessTitle: 'संदेश तैयार है!',
+        formSuccessDesc: 'आपकी जानकारी के साथ व्हाट्सएप खुल गया है। यदि नहीं खुला तो नीचे दिए बटन पर टैप करें।',
+        formSuccessBtn: 'अभी व्हाट्सएप खोलें',
+        footerTagline: 'मंदसौर का भरोसेमंद मेडिकल स्टोर',
+        footerDesc: 'नई आबादी, मंदसौर में आपका स्थानीय मेडिकल स्टोर, जो दवाई की जानकारी और आसान व्हाट्सएप संपर्क सुविधा प्रदान करता है।',
+        footerLinksTitle: 'मुख्य लिंक',
+        footerContactTitle: 'पता व संपर्क',
+        footerLegalTitle: 'जानकारी',
+        privacyLink: 'गोपनीयता नीति (Privacy Policy)',
+        termsLink: 'नियम एवं शर्तें (Terms)',
+        medicalDisclaimer: '<strong class="text-white/80">चिकित्सा एवं उपलब्धता अस्वीकरण:</strong> सभी दवाइयों और उत्पादों की उपलब्धता श्री नाकोड़ा मेडिकोज़ द्वारा पुष्टि के अधीन है। प्रिस्क्रिप्शन दवाइयाँ केवल पंजीकृत डॉक्टर की मान्य पर्ची पर ही दी जाती हैं। इस वेबसाइट पर दी गई जानकारी केवल सामान्य सुविधा के लिए है, यह चिकित्सीय सलाह नहीं है — किसी भी बीमारी या इलाज के लिए योग्य डॉक्टर से परामर्श अवश्य लें।',
+        allRights: 'सर्वाधिकार सुरक्षित।',
+        footerLocalNote: 'नई आबादी और मंदसौर, मध्य प्रदेश की सेवा में',
+        floatingWa: 'व्हाट्सएप करें',
+        mobCall: 'कॉल करें',
+        mobWa: 'व्हाट्सएप',
+        mobDir: 'रास्ता देखें',
+        modalClose: 'बंद करें'
+      }
+    };
+
+    let currentLang = 'en';
+
+    function buildWhatsAppUrl(customMessage) {
+      const msg = customMessage || BUSINESS_CONFIG.defaultWhatsAppMessage[currentLang];
+      return `https://wa.me/${BUSINESS_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+    }
+
+    function updateDynamicLinks() {
+      // Default WhatsApp links
+      document.querySelectorAll('[data-wa-link]').forEach(el => {
+        el.setAttribute('href', buildWhatsAppUrl());
+        el.setAttribute('target', '_blank');
+        el.setAttribute('rel', 'noopener noreferrer');
+      });
+
+      // Service-specific WhatsApp links
+      document.querySelectorAll('[data-wa-custom]').forEach(el => {
+        const msg = el.getAttribute('data-wa-custom');
+        el.setAttribute('href', buildWhatsAppUrl(msg));
+        el.setAttribute('target', '_blank');
+        el.setAttribute('rel', 'noopener noreferrer');
+      });
+
+      // Phone links
+      document.querySelectorAll('[data-phone-link]').forEach(el => {
+        el.setAttribute('href', `tel:${BUSINESS_CONFIG.phoneTel}`);
+      });
+
+      // Directions links
+      document.querySelectorAll('[data-directions-link]').forEach(el => {
+        el.setAttribute('href', BUSINESS_CONFIG.mapsDirectionsUrl);
+      });
+    }
+
+    function renderBusinessHours() {
+      const containers = [
+        document.getElementById('location-hours-list'),
+        document.getElementById('contact-hours-list')
+      ];
+      const html = BUSINESS_CONFIG.hours.map(item => {
+        const days = currentLang === 'hi' ? item.daysHi : item.daysEn;
+        const time = currentLang === 'hi' ? item.timeHi : item.timeEn;
+        return `<div class="flex items-center justify-between gap-2">
+          <span class="font-semibold text-brand-charcoal">${days}</span>
+          <span class="text-brand-muted text-xs sm:text-sm">${time}</span>
+        </div>`;
+      }).join('');
+
+      containers.forEach(c => { if (c) c.innerHTML = html; });
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang === 'hi' ? 'hi' : 'en';
+
+      // Toggle active button styles
+      const btnEn = document.getElementById('lang-en');
+      const btnHi = document.getElementById('lang-hi');
+      if (lang === 'en') {
+        btnEn.className = 'px-2.5 py-1 rounded-full transition-all bg-brand-primary text-white shadow-sm';
+        btnHi.className = 'px-2.5 py-1 rounded-full transition-all text-brand-muted hover:text-brand-charcoal';
+      } else {
+        btnHi.className = 'px-2.5 py-1 rounded-full transition-all bg-brand-primary text-white shadow-sm';
+        btnEn.className = 'px-2.5 py-1 rounded-full transition-all text-brand-muted hover:text-brand-charcoal';
+      }
+
+      const dict = TRANSLATIONS[lang];
+
+      // Update text / HTML nodes
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) {
+          if (key === 'fullAddress' || key === 'medicalDisclaimer') {
+            el.innerHTML = dict[key];
+          } else {
+            el.textContent = dict[key];
+          }
+        }
+      });
+
+      // Update placeholders
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (dict[key] !== undefined) {
+          el.setAttribute('placeholder', dict[key]);
+        }
+      });
+
+      renderBusinessHours();
+      updateDynamicLinks();
+    }
+
+    // Quick Hero WhatsApp Medicine Input Handler
+    function sendQuickHeroWhatsApp() {
+      const input = document.getElementById('hero-med-input');
+      const query = input ? input.value.trim() : '';
+      let msg;
+      if (query) {
+        msg = currentLang === 'hi'
+          ? `नमस्ते श्री नाकोड़ा मेडिकोज़! मुझे "${query}" की उपलब्धता के बारे में जानकारी चाहिए। कृपया मेरी मदद करें।`
+          : `Hello Shree Nakoda Medicose! I would like to enquire about availability for: "${query}". Please assist me.`;
+      } else {
+        msg = BUSINESS_CONFIG.defaultWhatsAppMessage[currentLang];
+      }
+      window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
+    }
+
+    // Contact Form Validation & WhatsApp Redirect
+    document.getElementById('enquiry-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const nameEl = document.getElementById('cust-name');
+      const phoneEl = document.getElementById('cust-phone');
+      const typeEl = document.getElementById('enquiry-type');
+      const msgEl = document.getElementById('cust-message');
+
+      const errName = document.getElementById('err-name');
+      const errPhone = document.getElementById('err-phone');
+      const errMsg = document.getElementById('err-message');
+
+      let valid = true;
+
+      const nameVal = nameEl.value.trim();
+      const phoneDigits = phoneEl.value.replace(/\D/g, '');
+      const msgVal = msgEl.value.trim();
+
+      if (!nameVal) {
+        errName.classList.remove('hidden');
+        valid = false;
+      } else {
+        errName.classList.add('hidden');
+      }
+
+      if (phoneDigits.length < 10) {
+        errPhone.classList.remove('hidden');
+        valid = false;
+      } else {
+        errPhone.classList.add('hidden');
+      }
+
+      if (!msgVal) {
+        errMsg.classList.remove('hidden');
+        valid = false;
+      } else {
+        errMsg.classList.add('hidden');
+      }
+
+      if (!valid) return;
+
+      const selectedTypeText = typeEl.options[typeEl.selectedIndex].text;
+      const waText = currentLang === 'hi'
+        ? `नमस्ते श्री नाकोड़ा मेडिकोज़!\nनाम: ${nameVal}\nफ़ोन: ${phoneEl.value.trim()}\nविषय: ${selectedTypeText}\nविवरण: ${msgVal}`
+        : `Hello Shree Nakoda Medicose!\nName: ${nameVal}\nPhone: ${phoneEl.value.trim()}\nEnquiry Type: ${selectedTypeText}\nDetails: ${msgVal}`;
+
+      const waUrl = buildWhatsAppUrl(waText);
+      const manualBtn = document.getElementById('manual-wa-trigger');
+      manualBtn.setAttribute('href', waUrl);
+
+      document.getElementById('form-success').classList.remove('hidden');
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isHidden));
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    // Privacy Policy & Terms Modals
+    const LEGAL_CONTENT = {
+      privacy: {
+        titleEn: 'Privacy Policy – Shree Nakoda Medicose',
+        titleHi: 'गोपनीयता नीति – श्री नाकोड़ा मेडिकोज़',
+        bodyEn: `
+          <p>Shree Nakoda Medicose respects your privacy. This website is designed to help local customers in Mandsaur easily contact our pharmacy via phone or WhatsApp.</p>
+          <p><strong>Information You Share:</strong> When you fill out the enquiry form or message us on WhatsApp, your name, phone number, and medicine enquiry are sent directly to our WhatsApp contact so we can respond to your request. This website does not store your personal health records or prescriptions on external servers.</p>
+          <p><strong>Third-Party Services:</strong> Clicking WhatsApp, Call, or Google Maps links connects you to those respective services under their own privacy policies.</p>
+          <p>For any privacy questions, please contact us directly at +91 99779 63272 or visit our store on Geeta Bhawan Road, Nai Abaadi, Mandsaur.</p>
+        `,
+        bodyHi: `
+          <p>श्री नाकोड़ा मेडिकोज़ आपकी गोपनीयता का सम्मान करता है। यह वेबसाइट मंदसौर के स्थानीय ग्राहकों को फ़ोन या व्हाट्सएप के माध्यम से हमारे मेडिकल स्टोर से आसानी से संपर्क करने में मदद करने के लिए बनाई गई है।</p>
+          <p><strong>आपकी जानकारी:</strong> जब आप पूछताछ फॉर्म भरते हैं या व्हाट्सएप पर मैसेज करते हैं, तो आपका नाम, मोबाइल नंबर और दवाई का विवरण सीधे हमारे व्हाट्सएप पर जाता है ताकि हम आपको जवाब दे सकें। यह वेबसाइट आपकी निजी जानकारी किसी बाहरी सर्वर पर सेव नहीं करती।</p>
+          <p>किसी भी प्रश्न के लिए कृपया +91 99779 63272 पर सीधे संपर्क करें।</p>
+        `
+      },
+      terms: {
+        titleEn: 'Terms & Conditions – Shree Nakoda Medicose',
+        titleHi: 'नियम एवं शर्तें – श्री नाकोड़ा मेडिकोज़',
+        bodyEn: `
+          <p><strong>Enquiry &amp; Availability:</strong> Submitting an enquiry via this website or WhatsApp does not guarantee stock availability. All medicine availability, pricing, and delivery or pickup arrangements are subject to confirmation by Shree Nakoda Medicose.</p>
+          <p><strong>Prescriptions:</strong> Prescription medicines are dispensed strictly in accordance with applicable Indian pharmacy regulations and require a valid prescription from a qualified medical practitioner.</p>
+          <p><strong>Medical Advice Disclaimer:</strong> Content on this website is for general informational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional.</p>
+        `,
+        bodyHi: `
+          <p><strong>उपलब्धता की पुष्टि:</strong> वेबसाइट या व्हाट्सएप के माध्यम से पूछताछ करने का अर्थ स्टॉक की गारंटी नहीं है। सभी दवाइयों की उपलब्धता, कीमत और डिलीवरी या पिकअप की व्यवस्था श्री नाकोड़ा मेडिकोज़ द्वारा पुष्टि के अधीन है।</p>
+          <p><strong>प्रिस्क्रिप्शन नियम:</strong> प्रिस्क्रिप्शन दवाइयाँ केवल योग्य डॉक्टर की मान्य पर्ची पर ही उपलब्ध कराई जाती हैं।</p>
+          <p><strong>चिकित्सीय सलाह:</strong> यह वेबसाइट केवल संपर्क सुविधा के लिए है। किसी भी स्वास्थ्य समस्या या दवाई के उपयोग के लिए योग्य डॉक्टर से परामर्श लें।</p>
+        `
+      }
+    };
+
+    function openModal(type) {
+      const modal = document.getElementById('legal-modal');
+      const title = document.getElementById('modal-title');
+      const body = document.getElementById('modal-body');
+      const data = LEGAL_CONTENT[type];
+      title.textContent = currentLang === 'hi' ? data.titleHi : data.titleEn;
+      body.innerHTML = currentLang === 'hi' ? data.bodyHi : data.bodyEn;
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      document.getElementById('legal-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('legal-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'legal-modal') closeModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // Scroll Reveal Observer
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // Initialize Page
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+    setLanguage('en');
+  </script>
+</body>
+</html>
